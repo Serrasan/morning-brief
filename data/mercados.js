@@ -1,6 +1,6 @@
 // Generado por scripts/actualizar_mercados.py (Yahoo Finance) — no editar a mano
 window.MERCADOS = {
- "actualizado": "2026-12-25T14:45Z",
+ "actualizado": "2026-12-25T21:18Z",
  "bolsas": {
   "IBEX 35": {
    "v": 19532.30078125,
@@ -67,12 +67,12 @@ window.MERCADOS = {
    "anio": 48731.16015625
   },
   "Nikkei": {
-   "v": 60245.0390625,
-   "fecha": "2026-12-25",
-   "dia": 60615.390625,
-   "sem": 60482.3515625,
-   "mes": 57011.62109375,
-   "anio": 50407.7890625
+   "v": 60615.390625,
+   "fecha": "2026-12-24",
+   "dia": 60196.62890625,
+   "sem": 59765.9609375,
+   "mes": 58644.62890625,
+   "anio": 50344.1015625
   },
   "Hang Seng": {
    "v": 22697.41015625,
